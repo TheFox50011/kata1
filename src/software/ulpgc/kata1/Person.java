@@ -19,7 +19,7 @@ public class Person {
         this.birthDate = birthDate;
     }
 
-    publi int getAge(){
+    public int getAge(){
         return toYears(LocalDate.now().toEpochDay() - birthDate.toEpochDay());
     }
 
